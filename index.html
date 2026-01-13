@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AUTONOVA | Servicio Automotriz</title>
+
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
       rel="stylesheet"
@@ -14,146 +15,168 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
-    <nav class="navbar">
-      <div class="logo">AUTO<span>NOVA</span></div>
-      <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#catalogo">Catálogo</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-        <li>
-          <a href="login.html" class="admin-icon"
-            ><i class="fas fa-user-shield"></i
-          ></a>
-        </li>
-      </ul>
-    </nav>
 
-    <header id="inicio" class="hero">
-      <div class="hero-content">
-        <h1>Pasión por la Mecánica</h1>
-        <p>Servicio profesional para que tu vehículo nunca se detenga.</p>
-        <a
-          href="https://calendar.app.google/2e5vhocDr9i7KQHs8"
-          target="_blank"
-          class="btn-main"
-        >
-          Agendar ahora
-        </a>
-      </div>
+  <body>
+    <!-- Header / Navegación -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">AUTO<span>NOVA</span></div>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li>
+            <a href="login.html" class="admin-icon">
+              <i class="fas fa-user-shield"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Hero -->
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <h1>Pasión por la Mecánica</h1>
+          <p>Servicio profesional para que tu vehículo nunca se detenga.</p>
+          <a
+            href="https://calendar.app.google/2e5vhocDr9i7KQHs8"
+            target="_blank"
+            class="btn-main"
+          >
+            Agendar ahora
+          </a>
+        </div>
+      </section>
     </header>
 
-    <section id="servicios" class="container">
-      <h2 class="section-title">Nuestros Servicios</h2>
-      <div class="services-grid">
-        <div class="service-box">
-          <i class="fas fa-tools"></i>
-          <h3>Preventivo</h3>
-          <p>Mantenimiento general y revisión de puntos de seguridad.</p>
-        </div>
-        <div class="service-box">
-          <i class="fas fa-microchip"></i>
-          <h3>Scanner</h3>
-          <p>Diagnóstico electrónico avanzado para todas las marcas.</p>
-        </div>
-        <div class="service-box">
-          <i class="fas fa-car-crash"></i>
-          <h3>Frenos</h3>
-          <p>Reparación y cambio de pastillas/discos certificados.</p>
-        </div>
-      </div>
-    </section>
+    <!-- Contenido principal -->
+    <main>
+      <!-- Servicios -->
+      <section id="servicios" class="container">
+        <h2 class="section-title">Nuestros Servicios</h2>
 
-    <section id="catalogo" class="container bg-light">
-      <h2 class="section-title">Catálogo</h2>
-      <div class="catalogo-grid">
-        <div class="card">
-          <div
-            class="card-img"
-            style="background-image: url('img/motor.jpg')"
-          ></div>
-          <div class="card-body">
-            <h3>Reparación de Motor</h3>
-            <p>Servicio integral con repuestos originales.</p>
-            <a href="#" class="btn-card">Cotizar</a>
+        <div class="services-grid">
+          <article class="service-box">
+            <i class="fas fa-tools"></i>
+            <h3>Preventivo</h3>
+            <p>Mantenimiento general y revisión de puntos de seguridad.</p>
+          </article>
+
+          <article class="service-box">
+            <i class="fas fa-microchip"></i>
+            <h3>Scanner</h3>
+            <p>Diagnóstico electrónico avanzado para todas las marcas.</p>
+          </article>
+
+          <article class="service-box">
+            <i class="fas fa-car-crash"></i>
+            <h3>Frenos</h3>
+            <p>Reparación y cambio de pastillas/discos certificados.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Catálogo -->
+      <section id="catalogo" class="container bg-light">
+        <h2 class="section-title">Catálogo</h2>
+
+        <div class="catalogo-grid">
+          <article class="card">
+            <div
+              class="card-img"
+              style="background-image: url('img/motor.jpg')"
+            ></div>
+            <div class="card-body">
+              <h3>Reparación de Motor</h3>
+              <p>Servicio integral con repuestos originales.</p>
+              <a href="#" class="btn-card">Cotizar</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div
+              class="card-img"
+              style="background-image: url('img/aceite.jpg')"
+            ></div>
+            <div class="card-body">
+              <h3>Cambio de Aceite</h3>
+              <p>Pack premium: Aceite sintético + Filtro.</p>
+              <a href="#" class="btn-card">Cotizar</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div
+              class="card-img"
+              style="background-image: url('img/neumatico.jpg')"
+            ></div>
+            <div class="card-body">
+              <h3>Neumáticos</h3>
+              <p>Venta e instalación de marcas líderes.</p>
+              <a href="#" class="btn-card">Cotizar</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contacto" class="container">
+        <h2 class="section-title">Contáctanos</h2>
+
+        <div class="contact-wrapper">
+          <div class="contact-form">
+            <form action="#">
+              <input type="text" placeholder="Tu Nombre" required />
+              <input type="email" placeholder="Tu Email" required />
+              <textarea
+                placeholder="Cuéntanos sobre tu vehículo..."
+                rows="5"
+              ></textarea>
+              <button type="submit" class="btn-submit">
+                Enviar Mensaje
+              </button>
+            </form>
           </div>
-        </div>
-        <div class="card">
-          <div
-            class="card-img"
-            style="background-image: url('img/aceite.jpg')"
-          ></div>
-          <div class="card-body">
-            <h3>Cambio de Aceite</h3>
-            <p>Pack premium: Aceite sintético + Filtro.</p>
-            <a href="#" class="btn-card">Cotizar</a>
-          </div>
-        </div>
-        <div class="card">
-          <div
-            class="card-img"
-            style="background-image: url('img/neumatico.jpg')"
-          ></div>
-          <div class="card-body">
-            <h3>Neumáticos</h3>
-            <p>Venta e instalación de marcas líderes.</p>
-            <a href="#" class="btn-card">Cotizar</a>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="contacto" class="container">
-      <h2 class="section-title">Contáctanos</h2>
-      <div class="contact-wrapper">
-        <div class="contact-form">
-          <form action="#">
-            <input type="text" placeholder="Tu Nombre" required />
-            <input type="email" placeholder="Tu Email" required />
-            <textarea
-              placeholder="Cuéntanos sobre tu vehículo..."
-              rows="5"
-            ></textarea>
-            <button type="submit" class="btn-submit">Enviar Mensaje</button>
-          </form>
-        </div>
+          <aside class="contact-info">
+            <h3>¿Cómo llegar?</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i>
+              Dirección referencial – Temuco
+            </p>
 
-        <div class="contact-info">
-          <h3>¿Cómo llegar?</h3>
-          <p>
-            <i class="fas fa-map-marker-alt"></i>
-            Dirección referencial – Temuco
-          </p>
+            <div class="map-responsive">
+              <iframe
+                src="https://www.google.com/maps?q=Temuco+Chile&output=embed"
+                width="100%"
+                height="200"
+                style="border: 0"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
 
-          <div class="map-responsive">
-            <iframe
-              src="https://www.google.com/maps?q=Temuco+Chile&output=embed"
-              width="100%"
-              height="200"
-              style="border: 0"
-              allowfullscreen
-              loading="lazy"
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=Trutruca+780+Temuco+Chile"
+              target="_blank"
+              class="btn-maps"
             >
-            </iframe>
-          </div>
-          <a
-            href="https://www.google.com/maps/dir/?api=1&destination=Trutruca+780+Temuco+Chile"
-            target="_blank"
-            class="btn-maps"
-          >
-            <i class="fas fa-route"></i> Cómo llegar
-          </a>
+              <i class="fas fa-route"></i> Cómo llegar
+            </a>
 
-          <a href="#" class="btn-wa">
-            <i class="fab fa-whatsapp"></i> Contacto referencial
-          </a>
+            <a href="#" class="btn-wa">
+              <i class="fab fa-whatsapp"></i> Contacto referencial
+            </a>
+          </aside>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
+    <!-- Footer -->
     <footer>
       <p>&copy; 2026 AUTONOVA - Proyecto ficticio para portafolio</p>
     </footer>
   </body>
 </html>
+
